@@ -1,9 +1,137 @@
 @import 'tailwindcss';
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
+@source '../../storage/framework/views/*.blade.php';
+@source '../views/**/*.blade.php';
+
+@font-face {
+    font-family: 'Striker';
+    src: url('/fonts/Striker.otf') format('opentype');
+    font-weight: 400 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IBMPlexSans';
+    src: url('/fonts/IBMPlexSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IBMPlexSans';
+    src: url('/fonts/IBMPlexSans-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IBMPlexSans';
+    src: url('/fonts/IBMPlexSans-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IBMPlexSans';
+    src: url('/fonts/IBMPlexSans-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IBMPlexMono';
+    src: url('/fonts/IBMPlexMono-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IBMPlexMono';
+    src: url('/fonts/IBMPlexMono-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IBMPlexMono';
+    src: url('/fonts/IBMPlexMono-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-display: 'Striker', 'IBMPlexSans', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'IBMPlexSans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'IBMPlexMono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    --color-twilight-950: #0c1018;
+    --color-twilight-900: #131924;
+    --color-twilight-850: #18202e;
+    --color-twilight-800: #1e2839;
+    --color-twilight-700: #2a374f;
+    --color-ink-100: #efede8;
+    --color-ink-300: #b8c1d1;
+    --color-ink-400: #8f9bb0;
+    --color-lantern: #e89b4f;
+    --color-skyline: #66bfe6;
+}
+
+@layer base {
+    html {
+        color-scheme: dark;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: var(--font-sans);
+        background-color: #0c1018;
+        color: #efede8;
+        min-height: 100vh;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+        background-color: rgba(232, 155, 79, 0.3);
+        color: #fff;
+    }
+}
+
+.dispatch-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(10, 14, 22, 0.34) 0%,
+            rgba(12, 16, 24, 0.62) 34%,
+            rgba(12, 16, 24, 0.84) 100%
+        ),
+        url('/images/background.png');
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+
+.dispatch-wordmark {
+    font-family: var(--font-display);
+    letter-spacing: 0.05em;
+    text-shadow:
+        0 4px 20px rgba(8, 11, 18, 0.85),
+        0 1px 0 rgba(8, 11, 18, 0.9);
+}
+
+/* Turns the black-on-white AD_white.jpeg monogram into crisp white lines on the dark header */
+.adept-logo-mark {
+    filter: invert(1) contrast(1.2);
+    mix-blend-mode: screen;
 }
