@@ -90,8 +90,8 @@
     <div class="mx-auto max-w-[1380px] px-3 pb-14 sm:px-6">
         <div class="grid grid-cols-1 items-start gap-5 lg:grid-cols-[216px_minmax(0,1fr)]">
 
-            {{-- Floating left Wiki navigation rail --}}
-            <aside class="space-y-3.5 lg:sticky lg:top-16">
+            {{-- Floating left Wiki navigation rail (moves below feed on mobile) --}}
+            <aside class="order-2 space-y-3.5 lg:order-1 lg:sticky lg:top-16">
                 <div class="rounded-lg border border-twilight-700/85 bg-twilight-900/92 p-3.5 shadow-lg shadow-black/30">
                     <h2 class="mb-2 border-b border-twilight-700/80 pb-1.5 text-xs font-semibold uppercase tracking-wider text-ink-400">
                         Navigation
@@ -170,7 +170,7 @@
             </aside>
 
             {{-- Framed main content sheet with Wiki-style top tab + search strip --}}
-            <main class="min-w-0">
+            <main class="order-1 min-w-0 lg:order-2">
                 <div class="flex flex-wrap items-end justify-between gap-2 px-1">
                     <div class="flex items-center gap-1">
                         <a
