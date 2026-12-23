@@ -13,7 +13,7 @@ class DatabaseSeeder extends Seeder
         $authors = [
             [
                 'name' => 'Adeoye Opeyemi',
-                'email' => 'adeoyeopeyemi951@gmail.com',
+                'email' => 'adept@tau.edu.ng',
                 'password' => Hash::make('password123'),
             ],
             [

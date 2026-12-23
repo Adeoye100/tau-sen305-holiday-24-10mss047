@@ -98,7 +98,7 @@ php artisan serve
 
 | Author | Email | Password |
 | :--- | :--- | :--- |
-| Adeoye Opeyemi | `adeoyeopeyemi951@gmail.com` | `password123` |
+| Adeoye Opeyemi | `adept@tau.edu.ng` | `password123` |
 | Toluwanimi Balogun | `tolu.balogun@tau.edu.ng` | `password123` |
 | Chidinma Okafor | `chidinma.okafor@tau.edu.ng` | `password123` |
 

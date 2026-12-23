@@ -11,7 +11,7 @@ class CommentSeeder extends Seeder
 {
     public function run(): void
     {
-        $adeoye = User::query()->where('email', 'adeoyeopeyemi951@gmail.com')->firstOrFail();
+        $adeoye = User::query()->where('email', 'adept@tau.edu.ng')->firstOrFail();
         $tolu = User::query()->where('email', 'tolu.balogun@tau.edu.ng')->firstOrFail();
         $chidinma = User::query()->where('email', 'chidinma.okafor@tau.edu.ng')->firstOrFail();
 
